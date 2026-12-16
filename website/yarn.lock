@@ -2917,6 +2917,24 @@
     micromark-util-character "^1.1.0"
     micromark-util-symbol "^1.0.1"
 
+"@stackql/docusaurus-plugin-aeo@^0.5.1":
+  version "0.5.1"
+  resolved "https://registry.yarnpkg.com/@stackql/docusaurus-plugin-aeo/-/docusaurus-plugin-aeo-0.5.1.tgz#2ee0a07b559bde408c9d44dcee3e8cfa28b069d0"
+  integrity sha512-xMLWk/DtD9tSDxbzUSLYUxL17JXnlfVr2wjYaVVFSEBpdej64htQzB54BUWIemAzlQVSIbuJUx5RKZ2hfvONLg==
+  dependencies:
+    "@slorber/remark-comment" "^1.0.0"
+    gray-matter "npm:@11ty/gray-matter@1.0.0"
+    remark-directive "^3.0.0"
+    remark-gfm "^4.0.0"
+    remark-mdx "^3.0.0"
+    remark-parse "^11.0.0"
+    unified "^11.0.3"
+
+"@stackql/docusaurus-plugin-stackql-deploy-template@^0.1.0":
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/@stackql/docusaurus-plugin-stackql-deploy-template/-/docusaurus-plugin-stackql-deploy-template-0.1.0.tgz#0e0ce78c022e4c177af8315602387b570883f08f"
+  integrity sha512-tv3om/9qWy568rHsRx55BUrPdEtahX8o9Vdgh6Zi5RBlka6+lQSznibtQ3hQAuRp9JYTYtGB0ns/O0RT8XAwXw==
+
 "@stackql/docusaurus-plugin-structured-data@^1.9.0":
   version "1.9.0"
   resolved "https://registry.yarnpkg.com/@stackql/docusaurus-plugin-structured-data/-/docusaurus-plugin-structured-data-1.9.0.tgz#86e363cd81ac14b468ad986286ab98b7af54b03e"
@@ -6492,6 +6510,16 @@ graceful-fs@^4.1.2, graceful-fs@^4.1.6, graceful-fs@^4.2.0, graceful-fs@^4.2.11,
   version "4.2.11"
   resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.11.tgz#4183e4e8bf08bb6e05bbb2f7d2e0c8f712ca40e3"
   integrity sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==
+
+"gray-matter@npm:@11ty/gray-matter@1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@11ty/gray-matter/-/gray-matter-1.0.0.tgz#35ee04d76b870893c053f64f659c923a7a9db2d7"
+  integrity sha512-7mJJl+wf1AByoT0PknQiQfOPnVNT4fevGrUBVWO4HXsnYn1aQPyRyrELYrNUFleUBM++KzMKN6QaxHPk0t/6/g==
+  dependencies:
+    js-yaml "^4.1.0"
+    kind-of "^6.0.3"
+    section-matter "^1.0.0"
+    strip-bom-string "^1.0.0"
 
 gzip-size@^6.0.0:
   version "6.0.0"
